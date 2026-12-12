@@ -1,4 +1,4 @@
-# Sixteen Skins — React Style Switcher
+# Reskin
 
 One demo page, sixteen design languages. Pick a preview and the whole page — nav, hero, buttons, cards, quote, footer — re-skins live.
 
